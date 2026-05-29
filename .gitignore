@@ -1,0 +1,224 @@
+# ===========================
+# Python & Virtual Environment
+# ===========================
+py_env/
+venv/
+env/
+ENV/
+.env
+.venv
+python_env*
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.mypy_cache/
+
+# ===========================
+# DuckDB Database Files
+# ===========================
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+duckdb/*.duckdb
+duckdb/*.duckdb.wal
+!duckdb/.gitkeep
+
+# ===========================
+# Airflow Specific
+# ===========================
+# Airflow logs
+logs/
+*.log
+airflow/logs/
+scheduler/logs/
+webserver/logs/
+worker/logs/
+
+# Airflow database
+airflow.db
+airflow.db-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Airflow configuration
+airflow.cfg
+webserver_config.py
+unittests.cfg
+.airflowignore
+
+# Airflow DAGs compiled files
+dags/__pycache__/
+dags/*.pyc
+dags/.airflowignore
+
+# Airflow plugins
+plugins/
+airflow/plugins/
+
+# Airflow local settings
+airflow_local_settings.py
+
+# ===========================
+# Docker & Containers
+# ===========================
+.dockerignore
+docker-compose.override.yml
+*.tar.gz
+*.tar
+docker/volumes/
+docker/registry/
+*.pid
+
+# Docker volumes (optional - uncomment if you want to ignore local volumes)
+# volumes/
+# postgres_data/
+# redis_data/
+
+# ===========================
+# IDE & Editor Files
+# ===========================
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+.idea_modules/
+.mypy_cache/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.~*
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===========================
+# OS Generated Files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.dll
+*.exe
+*.pyo
+*.pyd
+
+# ===========================
+# Project Specific
+# ===========================
+# Data files (if any)
+data/
+*.csv
+*.parquet
+*.json
+!sample_data/*.csv
+!sample_data/*.json
+
+# Reports and outputs
+outputs/
+reports/
+*.html
+*.xml
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Environment variables
+.env.local
+.env.*.local
+*.env
+
+# Credentials
+credentials.json
+service-account.json
+*.key
+*.pem
+*.p12
+
+# ===========================
+# Testing & Coverage
+# ===========================
+.coverage
+.coverage.*
+.coveragerc
+htmlcov/
+.tox/
+.pytest_cache/
+test_results/
+*.cover
+*.test
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+*.ipynb
+!examples/*.ipynb
+
+# ===========================
+# Build & Distribution
+# ===========================
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+develop-eggs/
+eggs/
+parts/
+bin/
+var/
+sdist/
+wheel/
+share/python-wheels/
+*.whl
+
+# ===========================
+# Backup Files
+# ===========================
+*.backup
+*.old
+*.orig
+*~
+*.swp
+
+# ===========================
+# CI/CD
+# ===========================
+.circleci/
+.travis.yml
+.jenkins/
+.github/
+.gitlab-ci.yml
+.terraform/
